@@ -1,5 +1,8 @@
+import argparse
 import re
 import codecs
+
+from striprtf._version import __version__
 
 """
 Taken from https://gist.github.com/gilsondev/7c1d2d753ddb522e7bc22511cfb08676
@@ -340,3 +343,19 @@ def rtf_to_text(text, encoding="cp1252", errors="strict"):
                 out += tchar
 
     return out
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("rtf_file", type=argparse.FileType("r", encoding="UTF-8"))
+    parser.add_argument("--version", action="version", version="%s" % __version__)
+    args = parser.parse_args()
+    in_rtf = args.rtf_file.read()
+    args.rtf_file.close()
+
+    content = rtf_to_text(in_rtf)
+    print(content)
+
+
+if __name__ == "__main__":
+    main()

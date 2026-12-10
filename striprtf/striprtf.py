@@ -257,6 +257,10 @@ def rtf_to_text(text, encoding="cp1252", errors="strict"):
                 errors=errors,
             )
             hexes = None
+        # Control words and symbols each count as one Unicode fallback character.
+        if curskip > 0 and (word or char):
+            curskip -= 1
+            continue
         if brace:
             curskip = 0
             if brace == "{":

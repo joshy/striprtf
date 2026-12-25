@@ -123,7 +123,7 @@ PATTERN = re.compile(
 )
 
 HYPERLINKS = re.compile(
-    r"(\{\\field\{\s*\\\*\\fldinst\{.*HYPERLINK\s(\".*\")\}{2}\s*\{.*?\s+(.*?)\}{2,3})",
+    r"(\{\\field\{\s*\\\*\\fldinst\{.*?HYPERLINK\s(\"(?:\\[{}]|[^{}])*?\")\}{2}\s*\{.*?\s+(.*?)\}{2,3})",
     re.IGNORECASE,
 )
 

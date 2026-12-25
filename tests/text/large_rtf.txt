@@ -91,11 +91,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -152,11 +152,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -213,11 +213,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -274,11 +274,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -335,11 +335,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -396,11 +396,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -457,11 +457,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -518,11 +518,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -579,11 +579,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -640,11 +640,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -701,11 +701,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -762,11 +762,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -823,11 +823,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -884,11 +884,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -945,11 +945,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1006,11 +1006,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1067,11 +1067,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1128,11 +1128,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1189,11 +1189,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1250,11 +1250,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1311,11 +1311,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1372,11 +1372,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1433,11 +1433,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1494,11 +1494,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1555,11 +1555,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1616,11 +1616,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1677,11 +1677,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1738,11 +1738,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1799,11 +1799,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1860,11 +1860,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1921,11 +1921,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -1982,11 +1982,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2043,11 +2043,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2104,11 +2104,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2165,11 +2165,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2226,11 +2226,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2287,11 +2287,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2348,11 +2348,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2409,11 +2409,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2470,11 +2470,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2531,11 +2531,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2592,11 +2592,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2653,11 +2653,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2714,11 +2714,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2775,11 +2775,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2836,11 +2836,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2897,11 +2897,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -2958,11 +2958,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3019,11 +3019,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3080,11 +3080,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3141,11 +3141,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3202,11 +3202,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3263,11 +3263,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3324,11 +3324,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3385,11 +3385,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3446,11 +3446,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3507,11 +3507,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3568,11 +3568,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3629,11 +3629,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3690,11 +3690,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3751,11 +3751,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3812,11 +3812,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3873,11 +3873,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3934,11 +3934,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -3995,11 +3995,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4056,11 +4056,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4117,11 +4117,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4178,11 +4178,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4239,11 +4239,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4300,11 +4300,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4361,11 +4361,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4422,11 +4422,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4483,11 +4483,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4544,11 +4544,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4605,11 +4605,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4666,11 +4666,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4727,11 +4727,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4788,11 +4788,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4849,11 +4849,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4910,11 +4910,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -4971,11 +4971,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5032,11 +5032,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5093,11 +5093,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5154,11 +5154,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5215,11 +5215,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5276,11 +5276,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5337,11 +5337,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5398,11 +5398,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5459,11 +5459,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5520,11 +5520,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5581,11 +5581,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5642,11 +5642,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5703,11 +5703,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5764,11 +5764,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5825,11 +5825,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5886,11 +5886,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -5947,11 +5947,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6008,11 +6008,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6069,11 +6069,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6130,11 +6130,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6191,11 +6191,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6252,11 +6252,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6313,11 +6313,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6374,11 +6374,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6435,11 +6435,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6496,11 +6496,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6557,11 +6557,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6618,11 +6618,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6679,11 +6679,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6740,11 +6740,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6801,11 +6801,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6862,11 +6862,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6923,11 +6923,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -6984,11 +6984,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7045,11 +7045,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7106,11 +7106,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7167,11 +7167,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7228,11 +7228,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7289,11 +7289,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7350,11 +7350,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7411,11 +7411,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7472,11 +7472,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7533,11 +7533,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7594,11 +7594,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7655,11 +7655,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7716,11 +7716,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7777,11 +7777,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7838,11 +7838,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7899,11 +7899,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -7960,11 +7960,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -8021,11 +8021,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -8082,11 +8082,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -8143,11 +8143,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -8204,11 +8204,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -8265,11 +8265,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -8326,11 +8326,11 @@ Beschreibung der anzuwendenden Methode, wenn die Gewichtung nicht durch Kriterie
 Begründung, warum die Gewichtung der Zuschlagskriterien nicht angegeben wurde: Die Angabe Preis ist der Systematik dieses Veröffentlichungsvordruckes geschuldet. Für die Ermittlung des wirtschaftlichsten Angebotes ist ausschließlich die erzielbare Gesamtersparnis bezogen auf die Ausgaben des Referenzzeitraums in Euro maßgebend. Ein Auftragswert ist nicht ermittelbar. Die Ausgaben des Referenzzeitraums können den Vergabeunterlagen entnommen
 5.1.11 Auftragsunterlagen
 Sprachen, in denen die Auftragsunterlagen offiziell verfügbar sind: Deutsch
-Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622
+Internetadresse der Auftragsunterlagen: https://www.evergabe-online.de/tenderdocuments.html?id=874622("https://www.evergabe-online.de/tenderdocuments.html?id=874622")
 5.1.12 Bedingungen für die Auftragsvergabe
 Bedingungen für die Einreichung:
 Elektronische Einreichung: Erforderlich
-Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622
+Adresse für die Einreichung: https://www.evergabe-online.de/tenderdetails.html?id=874622("https://www.evergabe-online.de/tenderdetails.html?id=874622")
 Sprachen, in denen Angebote oder Teilnahmeanträge eingereicht werden können: Deutsch
 Elektronischer Katalog: Nicht zulässig
 Varianten: Nicht zulässig
@@ -8365,9 +8365,9 @@ Stadt: Bochum
 Postleitzahl: 44799
 Land, Gliederung (NUTS): Bochum, Kreisfreie Stadt (DEA51)
 Land: Deutschland
-E-Mail: team.rabattvertrag2027-1@kbs.de
+E-Mail: team.rabattvertrag2027-1@kbs.de("mailto:team.rabattvertrag2027-1@kbs.de")
 Telefon: +49 234 304 0
-Internetadresse: www.kbs.de
+Internetadresse: www.kbs.de("www.kbs.de")
 Rollen dieser Organisation:
 Beschaffer
 Organisation, die Teilnahmeanträge entgegennimmt
@@ -8380,7 +8380,7 @@ Stadt: Bonn
 Postleitzahl: 53113
 Land, Gliederung (NUTS): Bonn, Kreisfreie Stadt (DEA22)
 Land: Deutschland
-Internetadresse: http://www.bundeskartellamt.de
+Internetadresse: http://www.bundeskartellamt.de("http://www.bundeskartellamt.de")
 Rollen dieser Organisation:
 Überprüfungsstelle
 Organisation, die weitere Informationen für die Nachprüfungsverfahren bereitstellt

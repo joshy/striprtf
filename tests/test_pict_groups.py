@@ -80,6 +80,20 @@ class TestPictGroups(unittest.TestCase):
     def test_unterminated_pict(self):
         self.assertEqual("text", rtf_to_text(r"{\rtf1 text{\pict\bin2 ab"))
 
+    def test_bin_without_length(self):
+        # issue 87
+        self.assertEqual("ab", rtf_to_text(r"{\rtf1 a{\pict\bin}b}"))
+
+    def test_bin_with_huge_length(self):
+        for digits in (10, 11, 25, 5000):
+            with self.subTest(digits=digits):
+                rtf = r"{\rtf1 text{\pict\bin" + "9" * digits + " x}y}"
+                self.assertEqual("text", rtf_to_text(rtf))
+
+    def test_bin_length_with_leading_zeros(self):
+        rtf = r"{\rtf1 a{\pict\bin" + "0" * 20 + "2 }}}b}"
+        self.assertEqual("ab", rtf_to_text(rtf))
+
     def test_text_without_binary_data_is_untouched(self):
         rtf = r"{\rtf1 a{\pict\pngblip 89504e47}b}"
         self.assertIs(rtf, remove_pict_groups(rtf))

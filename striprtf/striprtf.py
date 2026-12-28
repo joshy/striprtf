@@ -147,7 +147,11 @@ def _pict_group_end(rtf_text, i):
         if not token:
             return len(rtf_text)
         if token.group(1) is not None:  # \binN: skip the binary data
-            i = token.end() + int(token.group(1))
+            length = token.group(1).lstrip("0") or "0"
+            if len(length) > 10:
+                # longer than any text, and int() or the search could raise on it
+                return len(rtf_text)
+            i = token.end() + int(length)
             continue
         i = token.end()
         if token.group() == "{":

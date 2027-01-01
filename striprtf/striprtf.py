@@ -122,10 +122,76 @@ PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-HYPERLINKS = re.compile(
-    r"(\{\\field\{\s*\\\*\\fldinst\{.*HYPERLINK\s(\".*\")\}{2}\s*\{.*?\s+(.*?)\}{2,3})",
-    re.IGNORECASE,
-)
+HYPERLINK_FIELD = re.compile(r"\{\\field\{\s*\\\*\\fldinst\{", re.IGNORECASE)
+HYPERLINK_WORD = re.compile(r"HYPERLINK", re.IGNORECASE)
+# the url with its quotes: everything up to the next brace that is not escaped
+HYPERLINK_URL = re.compile(r"\s(\"[^{}\\]*(?:\\[\\{}]?[^{}\\]*)*)")
+HYPERLINK_RESULT = re.compile(r"\}\}\s*\{")
+WHITESPACE = re.compile(r"\s+")
+
+
+def _hyperlink_result_end(text, i):
+    """
+    Return the position after the braces closing the field result whose content starts
+    at ``i``, or -1. The link text follows the first whitespace, and it ends at the next
+    ``}}`` of the same line. A line break is only accepted inside that whitespace.
+    """
+    space = WHITESPACE.search(text, i)
+    while space:
+        end = text.find("}}", space.end())
+        if end < 0:
+            break
+        newline = text.find("\n", space.end(), end)
+        if newline < 0:
+            return end + 3 if text.startswith("}", end + 2) else end + 2
+        if "\n" in space.group():
+            break
+        space = WHITESPACE.search(text, newline)
+    return -1
+
+
+def append_hyperlink_urls(text):
+    """
+    Insert the url of each hyperlink field after the field, to get links like
+    ``link_text("http://link_dest")``.
+
+    Each part of the text is scanned only once. A single regex for the whole field scans
+    the rest of the line again from every field start, and from every whitespace of the
+    field result, so a small malformed document could take minutes.
+    """
+    result = []
+    copied = 0  # text[:copied] is already in result
+    line_end = -1
+    no_link_before = 0  # no hyperlink can start with a field before this position
+    field = HYPERLINK_FIELD.search(text)
+    while field:
+        i = field.end()
+        if i > line_end:
+            line_end = text.find("\n", i)
+            if line_end < 0:
+                line_end = len(text)
+        if i >= no_link_before:
+            # HYPERLINK has to be in the line where the field instruction starts
+            word = HYPERLINK_WORD.search(text, i, line_end)
+            while word:
+                scanned = word.end()
+                url = HYPERLINK_URL.match(text, scanned)
+                if url:
+                    scanned = url.end()
+                    if len(url.group(1)) > 1 and url.group(1).endswith('"'):
+                        field_result = HYPERLINK_RESULT.match(text, scanned)
+                        end = _hyperlink_result_end(text, field_result.end()) if field_result else -1
+                        if end >= 0:
+                            result.append(text[copied:end])
+                            result.append("(" + url.group(1) + ")")
+                            copied = i = end
+                            break
+                word = HYPERLINK_WORD.search(text, scanned, line_end)
+            else:
+                no_link_before = line_end
+        field = HYPERLINK_FIELD.search(text, i)
+    result.append(text[copied:])
+    return "".join(result)
 
 
 def remove_pict_groups(rtf_text):
@@ -222,9 +288,7 @@ def rtf_to_text(text, encoding="cp1252", errors="strict"):
     # Preprocess the RTF text to remove \pict groups
     text = remove_pict_groups(text)
 
-    text = re.sub(
-        HYPERLINKS, "\\1(\\2)", text
-    )  # captures links like link_text(http://link_dest)
+    text = append_hyperlink_urls(text)  # gives links like link_text("http://link_dest")
     stack = []
     fonttbl = {}
     default_font = None
